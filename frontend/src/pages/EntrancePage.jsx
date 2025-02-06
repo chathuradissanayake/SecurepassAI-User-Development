@@ -5,7 +5,7 @@ import { toast } from "react-hot-toast";
 import { FaQrcode } from "react-icons/fa";
 import { GoChevronLeft } from "react-icons/go";
 import { LuScanFace } from "react-icons/lu";
-import { Link, useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import { UserContext } from "../../context/userContext";
 import Faceicon from "../assets/go-in-facial.png";
 import Lock from "../assets/go-in-lock.png";
@@ -171,12 +171,14 @@ const EntrancePage = () => {
     setScanning(true);
   };
 
+  const handleBackNavigation = () => {
+    navigate(-1);
+  };
+
   return (
     <div>
         <div className="title flex items-center space-x-2 mb-8 dark:text-white">
-          <Link to="/">
-            <GoChevronLeft className="cursor-pointer" />
-          </Link>
+          <GoChevronLeft className="cursor-pointer" onClick={handleBackNavigation} />
           <span className="font-semibold">Go In</span>
         </div>
 
@@ -243,14 +245,14 @@ const EntrancePage = () => {
                 </p>
               )}
             </div>
-
+              
             <div className="flex justify-center">
               <button
                 onClick={startScanning}
                 disabled={!scanEnabled || scanning}
                 className={`${
                   scanning || !scanEnabled ? "bg-gray-300 dark:bg-slate-600 cursor-not-allowed py-2" : "bg-blue-500 hover:bg-blue-700 py-2"
-                } text-white font-sans py-2 rounded-full mb-3 w-40 flex justify-between pl-10 pr-5`}
+                } text-white font-sans py-3 rounded-full mb-3 w-40 flex justify-between pl-10 pr-5`}
               >
                 <span>Scan QR</span>
                 {scanEnabled && hasAccess && !scanning ? (
@@ -267,7 +269,7 @@ const EntrancePage = () => {
                 disabled={!hasAccess}
                 className={`${
                   hasAccess ? "bg-blue-500 hover:bg-blue-700 py-2" : "py-2 bg-gray-300 dark:bg-slate-600 cursor-not-allowed"
-                } text-white font-sans py-2 rounded-full  w-40 flex justify-between pl-10 pr-5`}
+                } text-white font-sans py-3 rounded-full  w-40 flex justify-between pl-10 pr-5`}
               >
                 <span>Scan Face</span>
                 
@@ -284,8 +286,8 @@ const EntrancePage = () => {
                 onClick={handleUnlockDoor}
                 disabled={!faceVerified || !isConnected}
                 className={`${
-                  faceVerified ? "bg-green-500 hover:bg-green-600 hover:animate-pulse py-3 mt-4 text-lg transition duration-200  ease-in-out hover:scale-110 border-2 border-green-400 shadow-[0_4px_15px_rgba(0,0,0,0.2)]" : "bg-gray-300 dark:bg-slate-600 cursor-not-allowed mt-3 py-2"
-                } text-white font-sans py-2 rounded-full mb-2 w-40`}
+                  faceVerified ? "bg-green-500 hover:bg-green-600 hover:animate-pulse py-4 mt-4 text-lg transition duration-200  ease-in-out hover:scale-110 border-2 border-green-400 shadow-[0_4px_15px_rgba(0,0,0,0.2)]" : "bg-gray-300 dark:bg-slate-600 cursor-not-allowed mt-3 py-2"
+                } text-white font-sans py-3 rounded-full mb-2 w-40`}
               >
                 Unlock Door
               </button>

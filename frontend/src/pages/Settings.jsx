@@ -1,9 +1,13 @@
 import React from 'react';
 import { GoChevronLeft, GoChevronRight } from "react-icons/go";
-import { Link, useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 
 const Settings = () => {
     const navigate = useNavigate();
+
+    const handleBackNavigation = () => {
+        navigate(-1);
+    };
 
   return (
     <>
@@ -12,9 +16,7 @@ const Settings = () => {
 
     
         <div className="title flex items-center space-x-2 mb-8 dark:text-slate-100">
-        <Link to="/">
-            <GoChevronLeft className="cursor-pointer" />
-        </Link>
+            <GoChevronLeft className="cursor-pointer" onClick={handleBackNavigation} />
             <span className='font-semibold'>Settings</span>
         </div>
 
@@ -54,7 +56,7 @@ const Settings = () => {
                 role="button"
                 onClick={() => navigate('/contactus')}
                 class="text-slate-800 dark:text-slate-100 dark:hover:bg-slate-600  flex w-full items-center rounded-md p-3 transition-all hover:bg-slate-100 focus:bg-slate-100 active:bg-slate-100 justify-between">
-                Customer Care
+                Contact us
                 <GoChevronRight className='text-gray-500'/>
             </div>
             <hr></hr>
