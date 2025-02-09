@@ -1,6 +1,6 @@
-# Backend for QR and FR Room Accessing System
+# Backend for SecurepassAI-User-Development
 
-This is the backend service for the QR and FR Room Accessing System. It handles authentication, database interactions, and other server-side logic.
+This is the backend service for SecurepassAI-User-Development. It handles authentication, database interactions, and other server-side logic.
 
 ## Getting Started
 
@@ -15,8 +15,8 @@ Make sure you have the following installed:
 
 1. Clone the repository:
     ```sh
-    git clone https://github.com/yourusername/qr-and-fr-room-accessing-system.git
-    cd qr-and-fr-room-accessing-system/backend
+    git clone https://github.com/yourusername/SecurepassAI-User-Development.git
+    cd SecurepassAI-User-Development/backend
     ```
 
 2. Install dependencies:
