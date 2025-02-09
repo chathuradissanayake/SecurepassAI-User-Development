@@ -1,7 +1,7 @@
-
+#SecurepassAI-User-Development
 
 ## Project Overview
-This project is the frontend part of the QR and FR Room Accessing System. It is built using modern web technologies to provide a seamless user experience.
+This project is the frontend part of the SecurepassAI-User-Development. It is built using modern web technologies to provide a seamless user experience.
 
 ## Getting Started
 
@@ -13,11 +13,11 @@ Make sure you have the following installed:
 ### Installation
 1. Clone the repository:
     ```sh
-    git clone https://github.com/chathuradissanayake/QR-and-FR-room-accessing-system.git
+    git clone https://github.com/chathuradissanayake/SecurepassAI-User-Development.git
     ```
 2. Navigate to the frontend directory:
     ```sh
-    cd QR-and-FR-room-accessing-system/frontend
+    cd SecurepassAI-User-Development/frontend
     ```
 3. Install the dependencies:
     ```sh
