@@ -1,4 +1,4 @@
-# SecurepassAI-User-Development
+# SecurepassAI User Application
 
 ## Project Overview
 SecurepassAI-User-Development is a MERN stack-based web application designed for user access control. It consists of a **frontend** built with React and a **backend** powered by Express.js and MongoDB. This project ensures secure user authentication and access management.
