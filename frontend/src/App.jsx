@@ -1,7 +1,12 @@
 import axios from "axios";
 import React, { useEffect, useRef } from "react";
 import { Toaster } from "react-hot-toast";
-import { Route, BrowserRouter as Router, Routes, useLocation } from "react-router-dom";
+import {
+  Route,
+  BrowserRouter as Router,
+  Routes,
+  useLocation,
+} from "react-router-dom";
 import { ThemeProvider } from "../context/ThemeContext";
 import { UserContextProvider } from "../context/userContext";
 import ProtectedRoute from "./components/ProtectedRoute";
@@ -29,6 +34,7 @@ import SignIn from "./pages/SignIn";
 import Success from "./pages/Success";
 import ThemeToggle from "./pages/ThemeToggle";
 import TypeCode from "./pages/TypeCode";
+import ReportUs from "./pages/ReportUs";
 
 // axios.defaults.baseURL = import.meta.env.VITE_API_URL;
 axios.defaults.withCredentials = true;
@@ -52,10 +58,10 @@ function App() {
     <ThemeProvider>
       <Router>
         <UserContextProvider>
-          
           <Toaster position="top-center" toastOptions={{ duration: 2000 }} />
           <Routes>
             <Route path="/signin" element={<SignIn />} />
+            <Route path="/report-us" element={<ReportUs />} />
             <Route path="/forgot-password" element={<ForgotPassword />} />
             <Route path="/reset-password" element={<ResetPassword />} />
             <Route path="/verify-code" element={<TypeCode />} />
