@@ -47,7 +47,7 @@ cd SecurepassAI-User-Development
    ```env
    MONGO_URL=your_mongo_url
    JWT_SECRET=your_jwt_secret
-   FRONTEND_URL=http://localhost:5173
+   FRONTEND_URL=http://localhost:3001
    PORT=8000
    ```
 4. Start the backend server:
@@ -80,7 +80,7 @@ cd SecurepassAI-User-Development
    ```sh
    npm run dev
    ```
-   The application will be available at `http://localhost:5173`.
+   The application will be available at `http://localhost:3001`.
 
 ## Building for Production
 
