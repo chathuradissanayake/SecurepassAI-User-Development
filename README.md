@@ -12,7 +12,7 @@ SecurepassAI-User-Development is a MERN stack-based web application designed for
 - **CompressorJs**: Image compression for optimized uploads.
 - **Vite**: A fast development server and build tool.
 
-### Backend
+### Backend 
 - **Node.js**: JavaScript runtime for backend development.
 - **Express.js**: A minimal and flexible Node.js web application framework.
 - **MongoDB**: NoSQL database for storing user data and authentication details.
